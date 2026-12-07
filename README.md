@@ -28,7 +28,6 @@ A **100% symmetric, zero-SPOF decentralized multi-UAV coverage planning framewor
 | `aerial_ondemcpp_arena.sdf` | `24m × 24m` multi-zone cluttered Gazebo Harmonic world (perimeter walls, SW chicanes, SE pillars, NW enclosed room, NE U-trap). |
 | `decent3_uav*_metrics.csv` | Empirical per-UAV telemetry logs from 3-drone decentralized runs. |
 | `decent10_uav*_metrics.csv` | Empirical per-UAV telemetry logs from 10-drone decentralized runs. |
-| `decentralized_concpp_technical_report.pdf` | Full engineering report covering mathematical formulation, architecture, and scaling results. |
 | `10_Drone_Swarm.mp4` | Recorded side-by-side Gazebo + Passive Observer video of the 10-drone decentralized run. |
 
 ---
