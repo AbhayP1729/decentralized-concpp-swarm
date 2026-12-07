@@ -4,11 +4,6 @@ A **100% symmetric, zero-SPOF decentralized multi-UAV coverage planning framewor
 
 ---
 
-## Simulation Demo (`10_Drone_Swarm.mp4`)
-
-- **Video:** [`10_Drone_Swarm.mp4`](./10_Drone_Swarm.mp4) (6× timelapse of 10 `gz_x500_depth` quadcopters exploring and partitioning the `24m × 24m` obstacle arena at a shared altitude `z = 2.5m` with live passive observer reconstruction).
-
----
 
 ## Project Architecture & Repository Files
 
@@ -28,7 +23,6 @@ A **100% symmetric, zero-SPOF decentralized multi-UAV coverage planning framewor
 | `aerial_ondemcpp_arena.sdf` | `24m × 24m` multi-zone cluttered Gazebo Harmonic world (perimeter walls, SW chicanes, SE pillars, NW enclosed room, NE U-trap). |
 | `decent3_uav*_metrics.csv` | Empirical per-UAV telemetry logs from 3-drone decentralized runs. |
 | `decent10_uav*_metrics.csv` | Empirical per-UAV telemetry logs from 10-drone decentralized runs. |
-| `10_Drone_Swarm.mp4` | Recorded side-by-side Gazebo + Passive Observer video of the 10-drone decentralized run. |
 
 ---
 
